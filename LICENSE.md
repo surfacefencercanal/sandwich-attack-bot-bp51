@@ -1,4 +1,4 @@
-# 
+# premium Bot for sandwich attack bot | multi-wallet-support & rug-pull-detection is the best sandwich attack bot, featuring multi-wallet-support and rug-pull-detection. Fast,
 
 
 
